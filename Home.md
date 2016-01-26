@@ -1,3 +1,6 @@
+Telegram API
+===========
+
 This is a complete PHP7 bot API implementation for Telegram.
 
 About this class
