@@ -87,7 +87,7 @@ so it can happen that things in that repository may or may not work as expected.
 [Inline bots](https://github.com/unreal4u/telegram-api/wiki/Inline-Bots)
 ----------
 
-For information and documentation about inline bots, please visit [the following wiki](https://github.com/unreal4u/telegram-api/wiki/Inline-Bots).
+For information and documentation about inline bots, please visit [the following dedicated section](https://github.com/unreal4u/telegram-api/wiki/Inline-Bots).
 
 Why this class?
 ----------
