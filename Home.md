@@ -84,8 +84,10 @@ More information on this? You can check [how I implemented](https://github.com/u
 [timeBot](https://telegram.me/TheTimeBot). Take however into account that the cited repo is only a playground (for now), 
 so it can happen that things in that repository may or may not work as expected.
 
-(Inline bots)[https://github.com/unreal4u/telegram-api/wiki/Inline-Bots]
+[Inline bots](https://github.com/unreal4u/telegram-api/wiki/Inline-Bots)
 ----------
+
+For information and documentation about inline bots, please visit [the following wiki](https://github.com/unreal4u/telegram-api/wiki/Inline-Bots).
 
 Why this class?
 ----------
