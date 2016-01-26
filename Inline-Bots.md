@@ -1,6 +1,3 @@
-Inline bots
-======
-
 These type of bots were introduced in January 2016 and extend the capabilities current bots have. With this type of bots
 you can basically just invoke a bot in whatever conversation you have with somebody and then some quick search results
 will appear so that you can choose from one.
