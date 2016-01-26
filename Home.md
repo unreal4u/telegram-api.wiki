@@ -109,14 +109,10 @@ But I wanted to study a bunch of new concepts for me and make a standalone clien
 I had heard of all these great tools previously but I didn't have a nice project to work on and learn properly. So this
 project was born. 
 
-Extra requirements
+[Extra requirements](https://github.com/unreal4u/telegram-api/wiki/Creating-a-bot)
 ----------
 
-You need an actual working bot at Telegram to get started. To do so, initiate a talk with the 
-[@BotFather](https://telegram.me/botfather) (lol) and follow its instructions. More information on how to do so can be 
-found at the amazing documentation here: [https://core.telegram.org/bots](https://core.telegram.org/bots)
-
-Also [check here for step-by-step instructions](https://github.com/akalongman/php-telegram-bot/blob/master/README.md).
+Please follow directions on the [dedicated wiki page](https://github.com/unreal4u/telegram-api/wiki/Creating-a-bot)
 
 Getting everything started up
 -----------
