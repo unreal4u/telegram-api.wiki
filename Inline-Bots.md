@@ -11,7 +11,7 @@ you are required to send back (so that Telegram knows what to display to which u
 
 The following example code should help you a lot with this: 
 
-<pre>
+```php
 $update = new Update($_POST);
 
 if (!empty($update->inline_query)) {
@@ -27,11 +27,11 @@ if (!empty($update->inline_query)) {
     $tgLog = new TgLog(BOT_TOKEN);
     $result = $tgLog->performApiRequest($answerInlineQuery);
 }
-</pre>
+```
 
 A functional example can be found in a [working implementation](https://github.com/unreal4u/tg-timebot).
 
-Getting a chosen_inline_result back
+Getting a <code>chosen_inline_result</code> back
 -----------
 
 This can be tricky because when you set up a bot with the botfather, you must also set the option to be able to receive the chosen inline result. So, all you have to do to begin receiving the chosen_inline_result back, is set `/setinlinefeedback` to any value except disabled in a conversation with the BotFather. Now you're ready to go!
