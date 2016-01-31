@@ -124,33 +124,9 @@ that there are some caveats on this, so you may be better out with the SetWebhoo
 Semver
 -----------
 
-I will try my best to respect Semantic Versioning.  
+I will try my best to respect [Semantic Versioning](http://semver.org).  
 That being said, the first stable release is v1.0.0, from there on no mayor BC changes will occur unless we update
 the major.
 
-Want to colaborate?
+[Want to colaborate?](https://github.com/unreal4u/telegram-api/wiki/Want-to-colaborate%3F)
 -----------
-
-You are free to do so, just send a pull request. Try to respect the PSR-2 styling guide (or PSR-12 whenever it comes 
-out). 
-
-Instructions
-
-* Clone this repo
-
-* Execute: 
-```bash
-vagrant up # Might take a while :)
-vagrant ssh
-cd /var/www/default/
-composer install -o
-```
-
-* To unit test:
-```bash
-vagrant ssh
-cd /var/www/default/
-vendor/bin/phpunit
-```
-
-* That's all folks!
