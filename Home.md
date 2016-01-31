@@ -32,25 +32,25 @@ Installation
 
 The preferred method is composer, so add the following to your composer.json:
 
-<pre>
+```json
 {
   "require": {
     "unreal4u/telegram-api": "~1.0"
   }
 }
-</pre>
+```
 
 Basic usage
 ----------
 
-<pre>
+```php
 $sendMessage = new SendMessage();
 $sendMessage->chat_id = A_USER_CHAT_ID;
 $sendMessage->text = 'Hello world!';
 
 $tgLog = new TgLog(BOT_TOKEN);
 $message = $tgLog->performApiRequest($sendMessage);
-</pre>
+```
 
 With the SendMessage() object, you can create a message to be sent through the TelegramLog object.  
 All other functionality is based upon this behaviour, so every other method is very similar: you instantiate an object, 
@@ -64,19 +64,19 @@ Getting updates via Webhook
 
 The first thing you'll have to do is register a webhook with Telegram via the SetWebhook method:
 
-<pre>
+```php
 $setWebhook = new SetWebhook();
 $setWebhook->url = '[YOUR HTTPS URL]';
 
 $tgLog = new TgLog(BOT_TOKEN);
 $tgLog->performApiRequest($setWebhook);
-</pre>
+```
 
 This will leave you prepared to start receiving updates on the chosen URL: 
 
-<pre>
+```php
 $update = new Update($_POST);
-</pre>
+```
 
 Now <code>$update</code> will contain the actual Update object. Hope that wasn't too difficult :)
 
@@ -136,21 +136,21 @@ out).
 
 Instructions
 
-1- Clone this repo
+* Clone this repo
 
-2- Execute: 
-<pre>
+* Execute: 
+```bash
 vagrant up # Might take a while :)
 vagrant ssh
 cd /var/www/default/
 composer install -o
-</pre>
+```
 
-3- To unit test:
-<pre>
+* To unit test:
+```bash
 vagrant ssh
 cd /var/www/default/
 vendor/bin/phpunit
-</pre>
+```
 
-4- That's all folks!
+* That's all folks!
