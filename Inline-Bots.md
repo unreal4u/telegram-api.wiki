@@ -12,6 +12,11 @@ you are required to send back (so that Telegram knows what to display to which u
 The following example code should help you a lot with this: 
 
 ```php
+use unreal4u\TelegramAPI\Telegram\Types\Inline\Query\Result\Article();
+use unreal4u\TelegramAPI\Telegram\Types\InputMessageContent\Text;
+use \unreal4u\TelegramAPI\Telegram\Methods\AnswerInlineQuery;
+use \unreal4u\TelegramAPI\TgLog;
+
 $update = new Update($_POST);
 
 if (!empty($update->inline_query)) {
