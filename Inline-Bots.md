@@ -15,17 +15,25 @@ The following example code should help you a lot with this:
 $update = new Update($_POST);
 
 if (!empty($update->inline_query)) {
-    $inlineQueryResultArticle = new InlineQueryResultArticle();
+    $inlineQueryResultArticle = new Article();
     $inlineQueryResultArticle->title = 'Hello world';
-    $inlineQueryResultArticle->message_text = 'This should be interesting';
-    $inlineQueryResultArticle->id = md5(uniqid());
-    
+
+    $inputMessageContentText = new Text();
+    $inputMessageContentText->message_text = 'This should be an interesting comment';
+
+    $inlineQueryResultArticle->input_message_content = $inputMessageContentText;
+    $inlineQueryResultArticle->id = md5('something unique that you can query on later');
+
     $answerInlineQuery = new AnswerInlineQuery();
     $answerInlineQuery->inline_query_id = $update->inline_query->id;
-    $answerInlineQuery->results[] = $inlineQueryResultArticle;
-    
-    $tgLog = new TgLog(BOT_TOKEN);
-    $result = $tgLog->performApiRequest($answerInlineQuery);
+    $answerInlineQuery->addResult($inlineQueryResultArticle);
+
+    try {
+        $tgLog = new TgLog(BOT_TOKEN);
+        $result = $tgLog->performApiRequest($answerInlineQuery);
+    } catch (\Exception $e) {
+        echo '[EXCEPT] '.$e->getMessage().PHP_EOL;
+    }
 }
 ```
 
