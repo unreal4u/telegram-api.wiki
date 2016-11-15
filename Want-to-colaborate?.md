@@ -1,4 +1,4 @@
-You are free to do so, just send a pull request if you want to improve something. Try to respect the PSR-2 styling guide (or PSR-12 whenever it comes out). 
+You are free to do so, just send a pull request if you want to improve something. (Hint: [take a look at the open issues](https://github.com/unreal4u/telegram-api/issues)!) Try to respect the PSR-2 styling guide (or PSR-12 whenever it comes out). 
 
 Instructions
 
