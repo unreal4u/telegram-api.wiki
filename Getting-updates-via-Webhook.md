@@ -1,0 +1,26 @@
+The first thing you'll have to do is register a webhook with Telegram via the SetWebhook method:
+
+```php
+use \unreal4u\TelegramAPI\TgLog;
+use \unreal4u\TelegramAPI\Telegram\Methods\SetWebhook;
+
+$setWebhook = new SetWebhook();
+$setWebhook->url = '[YOUR HTTPS URL]';
+
+$tgLog = new TgLog(BOT_TOKEN);
+$tgLog->performApiRequest($setWebhook);
+```
+
+This will leave you prepared to start receiving updates on the chosen URL: 
+
+```php
+use \unreal4u\TelegramAPI\Telegram\Types\Update;
+
+$update = new Update($_POST);
+```
+
+Now <code>$update</code> will contain the actual Update object. Hope that wasn't too difficult :)
+
+More information on this? You can check [how I implemented](https://github.com/unreal4u/tg-timebot) my 
+[timeBot](https://telegram.me/TheTimeBot). Take however into account that the cited repo is only a playground (for now), 
+so it can happen that things in that repository may or may not work as expected.
