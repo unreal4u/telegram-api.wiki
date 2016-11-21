@@ -7,23 +7,19 @@ Instructions
 * Execute: 
 ```bash
 vagrant up # Might take a while :)
-vagrant ssh
-cd /var/www/default/
-composer install -o
+bash bin/composer-update.sh
 ```
 
 * To unit test:
 ```bash
-vagrant ssh
-cd /var/www/default/
-vendor/bin/phpunit
+bash bin/run-tests.sh
 ```
 
-* To unit test with code coverage:
+* To unit test with code coverage, create a phpunit.xml and enable the logging options, then execute the following:
 ```bash
-vagrant ssh
-cd /var/www/default/
-./execute-tests.sh
+bash bin/run-tests.sh
 ```
+
+Please note that running the unit tests with code coverage is a very slow process!
 
 * That's all folks!
