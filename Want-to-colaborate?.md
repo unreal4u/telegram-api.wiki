@@ -15,7 +15,7 @@ bash bin/composer-update.sh
 bash bin/run-tests.sh
 ```
 
-* To unit test with code coverage, create a phpunit.xml and enable the logging options, then execute the following:
+* To unit test with code coverage, create a `phpunit.xml` (from the provided `phpunit.xml.dist`) and uncomment the logging options, then execute the following:
 ```bash
 bash bin/run-tests.sh
 ```
