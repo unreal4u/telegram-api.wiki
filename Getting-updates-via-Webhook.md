@@ -16,6 +16,7 @@ This will leave you prepared to start receiving updates on the chosen URL:
 ```php
 use \unreal4u\TelegramAPI\Telegram\Types\Update;
 
+// Getting POST request body and decoding it from JSON to associative array
 $updateData = json_decode(file_get_contents('php://input'), true);
 
 $update = new Update($updateData);
