@@ -32,10 +32,10 @@ include 'vendor/autoload.php';
 use GuzzleHttp\Exception\ClientException;
 use unreal4u\TelegramAPI\TgLog;
 use unreal4u\TelegramAPI\Telegram\Methods\GetMe;
+
 $tgLog = new TgLog(BOT_TOKEN);
-$getMe = new GetMe();
 try {
-    $response = $tgLog->performApiRequest($getMe);
+    $response = $tgLog->performApiRequest(new GetMe());
     echo '<pre>';
     var_dump($response);
     echo '</pre>';
