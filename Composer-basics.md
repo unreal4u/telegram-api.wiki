@@ -8,7 +8,7 @@ It is the default repository of Composer.
 
 # Installing composer
 
-Please check https://getcomposer.org/ for more information on that. The authors of composer should have a pretty decent how-to, way better than what I could write. 
+Please check https://getcomposer.org/download/ for more information on that. The authors of composer should have a pretty decent how-to, way better than what I could write. 
 
 # How do I install this project?
 
