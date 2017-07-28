@@ -50,7 +50,7 @@ $tgLog = new TgLog(BOT_TOKEN);
 // ----- TO THIS: -----
 $loop = \React\EventLoop\Factory::create();
 $handler = new \unreal4u\TelegramAPI\HttpClientRequestHandler($loop);
-$tgLog = new \unreal4u\TelegramAPI\TgLog(BOT_TOKEN, $handler);
+$tgLog = new TgLog(BOT_TOKEN, $handler);
 
 $getFile = new GetFile();
 $getFile->file_id = A_FILE_ID;
