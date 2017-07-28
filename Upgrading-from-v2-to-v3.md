@@ -78,6 +78,12 @@ $filePromise->then(
 $loop->run();
 ```
 
+However, any code where you do not process the reply passed back by `performApiRequest` will still work, e.g.:
+
+```php
+$tgLog->performApiRequest(new GetMe());
+```
+
 ## Custom -Array types now implement IteratorAggregate
 Array types (like `UpdatesArray`) now implement the [IteratorAggregate](http://php.net/manual/en/class.iteratoraggregate.php)
 interface. This means that they expose a `getIterator()` method, which can be used to get an object you can iterate over
