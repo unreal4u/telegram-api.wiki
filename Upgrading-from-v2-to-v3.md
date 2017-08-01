@@ -1,6 +1,9 @@
-v3 is (or will be) a major change in direction for this API.
+v3 is a major change in direction for this API.
 
 # Breaking changes
+## Change of order in parameters within constructor
+The TgLog class did change the order it receives the parameters. It used to be "Bot token" - "Logger" - "Request handler", and now it is "Bot token" - "Request handler" - "Logger".
+
 ## Request Handlers
 New in this release are so-called Request Handlers. A Request Handler is, simply said, a class that handles the talking
 to Telegram.
@@ -83,6 +86,8 @@ However, any code where you do not process the reply passed back by `performApiR
 ```php
 $tgLog->performApiRequest(new GetMe());
 ```
+
+Given that you provide enough time for the request to end before your script ends.
 
 ## Custom -Array types now implement IteratorAggregate
 Array types (like `UpdatesArray`) now implement the [IteratorAggregate](http://php.net/manual/en/class.iteratoraggregate.php)
