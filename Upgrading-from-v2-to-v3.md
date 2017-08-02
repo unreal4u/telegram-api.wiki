@@ -97,7 +97,7 @@ and interact with.
 This replaces the old `traverseObject()` method, which would yield all individual array elements.
 
 ## Better exceptions
-Instead of an exception with a generic `\stdClass()` object, every error will now throw a `ClientException`, which will contain more information about the specific error that is being thrown.
+Instead of an exception with a generic `\stdClass()` object, every unsuccessful request at Telegram will now throw a `ClientException`, which will contain more information about the specific error that is being thrown.
 
 # Under-the-hood changes
 ## Replaced Guzzle with React\HttpClient
