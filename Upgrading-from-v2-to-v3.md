@@ -96,6 +96,9 @@ and interact with.
 
 This replaces the old `traverseObject()` method, which would yield all individual array elements.
 
+## Better exceptions
+Instead of an exception with a generic `\stdClass()` object, every error will now throw a `ClientException`, which will contain more information about the specific error that is being thrown.
+
 # Under-the-hood changes
 ## Replaced Guzzle with React\HttpClient
 [Guzzle](http://docs.guzzlephp.org/en/stable/) does not fit well in an async nature. While it appears to have methods
