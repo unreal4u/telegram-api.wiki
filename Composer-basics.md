@@ -1,8 +1,10 @@
-# What is Composer?
+# What is...
+
+## ... Composer?
 
 Composer is a kind-of package manager that installs packages should you need them.
 
-# What is Packagist?
+## ... Packagist?
 
 It is the default repository of Composer.
 
