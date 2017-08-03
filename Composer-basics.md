@@ -2,7 +2,7 @@
 
 ## ... Composer?
 
-Composer is a kind-of package manager that installs packages should you need them.
+Composer is a kind-of package manager that installs packages should you need them. It will also create the autoload schema so that you can forget about include()'s and require()'s.
 
 ## ... Packagist?
 
