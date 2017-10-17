@@ -19,7 +19,7 @@ A basic example to install the Telegram API would be to create a new project. Th
 ```bash
 mkdir ~/myProject
 cd ~/myProject
-composer.phar require unreal4u/telegram-api:~2.4
+composer.phar require unreal4u/telegram-api:~3.2
 ```
 
 This will install the PHP 7 Telegram Bot API with all its dependencies within a vendor folder. To be able to use it, create an example.php file with the following:
@@ -29,24 +29,17 @@ This will install the PHP 7 Telegram Bot API with all its dependencies within a 
 
 declare(strict_types = 1);
 
-include 'vendor/autoload.php';
+include __DIR__.'/basics.php';
 
-use GuzzleHttp\Exception\ClientException;
-use unreal4u\TelegramAPI\TgLog;
+use React\EventLoop\Factory;
+use \unreal4u\TelegramAPI\HttpClientRequestHandler;
 use unreal4u\TelegramAPI\Telegram\Methods\GetMe;
+use unreal4u\TelegramAPI\TgLog;
 
-$tgLog = new TgLog(BOT_TOKEN);
-try {
-    $response = $tgLog->performApiRequest(new GetMe());
-    echo '<pre>';
-    var_dump($response);
-    echo '</pre>';
-} catch (ClientException $e) {
-    // Do whatever you want, function below contains exact JSON output from Telegram
-    echo 'Exception catched, error is: <pre>';
-    print_r(json_decode((string)$e->getResponse()->getBody()));
-    echo '</pre>';
-}
+$loop = Factory::create();
+$tgLog = new TgLog(BOT_TOKEN, new HttpClientRequestHandler($loop));
+$response = Clue\React\Block\await($tgLog->performApiRequest(new GetMe()), $loop);
+var_dump($response);
 ```
 
 Don't forget to define the constant BOT_TOKEN with your actual token.
