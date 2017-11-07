@@ -8,6 +8,8 @@ Instructions
 ```bash
 vagrant up # Might take a while :)
 bash bin/composer-update.sh
+cp examples/conf.php.sample examples/conf.php
+# Don't forget to adjust values in your newly created examples/conf.php
 ```
 
 * To unit test:
