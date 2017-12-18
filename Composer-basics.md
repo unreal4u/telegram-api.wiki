@@ -20,7 +20,7 @@ A basic example to install the Telegram API would be to create a new project. Th
 mkdir ~/myProject
 cd ~/myProject
 composer.phar require unreal4u/telegram-api:~3.3
-# Or, depending on your installation:
+# Or, depending on your installation method:
 composer require unreal4u/telegram-api:~3.3
 ```
 
