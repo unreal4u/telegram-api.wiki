@@ -19,7 +19,9 @@ A basic example to install the Telegram API would be to create a new project. Th
 ```bash
 mkdir ~/myProject
 cd ~/myProject
-composer.phar require unreal4u/telegram-api:~3.2
+composer.phar require unreal4u/telegram-api:~3.3
+# Or, depending on your installation:
+composer require unreal4u/telegram-api:~3.3
 ```
 
 This will install the PHP 7 Telegram Bot API with all its dependencies within a vendor folder. To be able to use it, create an example.php file with the following:
