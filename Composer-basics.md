@@ -31,7 +31,9 @@ This will install the PHP 7 Telegram Bot API with all its dependencies within a 
 
 declare(strict_types = 1);
 
-include __DIR__.'/basics.php';
+include __DIR__.'/vendor/autoload.php';
+
+define('BOT_TOKEN', '[your-secret-telegram-bot-token-id]');
 
 use React\EventLoop\Factory;
 use \unreal4u\TelegramAPI\HttpClientRequestHandler;
