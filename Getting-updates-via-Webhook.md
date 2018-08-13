@@ -1,13 +1,19 @@
 The first thing you'll have to do is register a webhook with Telegram via the SetWebhook method:
 
 ```php
+use \React\EventLoop\Factory;
+use \unreal4u\TelegramAPI\HttpClientRequestHandler;
+use \unreal4u\TelegramAPI\Telegram\Methods\GetUpdates;
+use \unreal4u\TelegramAPI\Abstracts\TraversableCustomType;
 use \unreal4u\TelegramAPI\TgLog;
 use \unreal4u\TelegramAPI\Telegram\Methods\SetWebhook;
+
+$loop = Factory::create();
 
 $setWebhook = new SetWebhook();
 $setWebhook->url = '[YOUR HTTPS URL]';
 
-$tgLog = new TgLog(BOT_TOKEN);
+$tgLog = new TgLog(BOT_TOKEN, new HttpClientRequestHandler($loop));
 $tgLog->performApiRequest($setWebhook);
 ```
 
