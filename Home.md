@@ -19,13 +19,10 @@ about but didn't have the time to play with them. The idea behind was to create 
 play nicely with the Telegram API. The end result however ended up being a complete bot API implementation, which can be
 used very easily.
 
-Why PHP7 only?
+Why PHP7+ only?
 ----------
 
-Mainly because PHP7 is a fantastic release and I wanted to release some new software based solely on this new version. 
-If however there is a lot of interest from the community to get a PHP5.6 or PHP5.5 compatible version, I could make one.
-You are free as well to contribute with a PHP-earlier branch. Just send in a pull request. However, take into 
-consideration that the master branch will be PHP7 only.
+Mainly because PHP7 is a fantastic release and I wanted to release some new software based solely on this new version in order to get to know more about it. 
 
 
 Semver
