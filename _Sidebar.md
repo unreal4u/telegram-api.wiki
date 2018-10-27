@@ -1,1 +1,5 @@
-https://github.com/unreal4u/telegram-api.wiki.git
+https://github.com/unreal4u/telegram-api/wiki
+https://github.com/unreal4u/telegram-api/wiki/Composer-basics
+https://github.com/unreal4u/telegram-api/wiki/Want-to-colaborate%3F
+
+Clone this: https://github.com/unreal4u/telegram-api.wiki.git
