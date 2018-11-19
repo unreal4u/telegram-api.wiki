@@ -6,6 +6,8 @@ Instructions
 
 * Execute: 
 ```bash
+vagrant plugin install vagrant-vbguest
+mkdir vendor
 vagrant up # Might take a while :)
 bash bin/composer-update.sh
 cp examples/conf.php.sample examples/conf.php
