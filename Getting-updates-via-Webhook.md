@@ -15,6 +15,7 @@ $setWebhook->url = '[YOUR HTTPS URL]';
 
 $tgLog = new TgLog(BOT_TOKEN, new HttpClientRequestHandler($loop));
 $tgLog->performApiRequest($setWebhook);
+$loop->run();
 ```
 
 This will leave you prepared to start receiving updates on the chosen URL: 
