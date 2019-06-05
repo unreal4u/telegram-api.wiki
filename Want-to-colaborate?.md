@@ -8,19 +8,19 @@ Instructions
 * Execute: 
 ```bash
 fin up
-bash bin/composer-update.sh
+fin composer-update
 cp examples/conf.php.sample examples/conf.php
 # Don't forget to adjust values in your newly created examples/conf.php
 ```
 
 * To unit test:
 ```bash
-bash bin/run-tests.sh
+fin run-tests
 ```
 
 * To unit test with code coverage, create a `phpunit.xml` (from the provided `phpunit.xml.dist`) and uncomment the logging options, then execute the following:
 ```bash
-bash bin/run-tests.sh
+fin run-tests
 ```
 
 Please note that running the unit tests with code coverage is a very slow process!
