@@ -3,12 +3,11 @@ You are free to do so, just send a pull request if you want to improve something
 Instructions
 
 * Clone this repo (or your fork)
+* Ensure you have installed [Docksal](https://docksal.io/).
 
 * Execute: 
 ```bash
-vagrant plugin install vagrant-vbguest
-mkdir vendor
-vagrant up # Might take a while :)
+fin up
 bash bin/composer-update.sh
 cp examples/conf.php.sample examples/conf.php
 # Don't forget to adjust values in your newly created examples/conf.php
